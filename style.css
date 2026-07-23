@@ -1,0 +1,68 @@
+body{
+   background-image: url(https://www.minecraft.net/content/dam/minecraftnet/games/spicewood/key-art/Net-Homepage-Keyart-Logo_1920x1080_02.jpg);
+}
+
+div {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   background-color: #272D33;
+   color: white;
+   font-size: 32px;
+   padding: 5px;
+}
+
+nav {
+   background-color: #272D33;
+   padding: 5px;
+   display: flex;
+}
+
+nav2 {
+   background-color: #272D33;
+   padding: 5px;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+}
+
+nav3 {
+   background-color: #272D33;
+   padding: 5px;
+   display: flex;
+   flex-direction: row;
+   justify-content: end;
+}
+
+nav4 {
+   background-color: #272D33;
+   padding: 5px;
+   display: flex;
+   flex-direction: column;
+}
+
+.items:hover {
+   color: greenyellow;
+   opacity: 0.5;
+}
+
+.items2 {
+   color: green;
+   border: 3px solid green;
+}
+
+.items2:hover {
+   background-color: grey;
+   opacity: 0.5;
+}
+
+a {
+   width: 125px;
+   text-align: center;
+   text-decoration: none;
+}
+
+div2{
+   background-color: #272D33;
+   padding: 5px;
+   display: flex;
+   justify-content: end;
+}
